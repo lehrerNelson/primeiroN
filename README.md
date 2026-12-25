@@ -1,6 +1,6 @@
 # primeiroN — AMS · 1º ano N
 
-Repositório da turma do **1º ano N** do Colégio Pedro Macedo, usado nas aulas de **AMS (Análise e Materiais de Sistema)** com o professor Nelson.
+Repositório da turma do **1º ano N** do Colégio Pedro Macedo, usado nas aulas de **AMS (Análise e Método para Sistemas)** com o professor Nelson.
 
 Aqui praticamos, passo a passo, as ferramentas básicas de quem trabalha com sistemas: terminal, **Git/GitHub** e programação em **C**.
 
